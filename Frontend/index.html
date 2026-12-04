@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Screening | Recruiter Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <h1>AI Resume Screening System</h1>
+        <p>Intelligent Bulk Resume Analysis & Candidate Ranking</p>
+    </header>
+
+    <main class="container">
+
+        <section class="upload-card">
+
+            <h2>Recruiter Screening Portal</h2>
+            <p>Upload a ZIP folder containing PDF resumes and enter the Job Description.</p>
+
+            <form id="resumeForm">
+
+                <label for="resumeZip">Upload Resume ZIP Folder</label>
+                <input type="file" id="resumeZip" accept=".zip" required>
+
+                <label for="jobDescription">Job Description</label>
+                <textarea id="jobDescription" rows="10" placeholder="Paste the complete Job Description here..." required></textarea>
+
+                <button type="submit" id="screenButton">
+                    Screen All Resumes
+                </button>
+
+            </form>
+
+        </section>
+
+        <div id="statusMessage"></div>
+
+        <section id="result"></section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
